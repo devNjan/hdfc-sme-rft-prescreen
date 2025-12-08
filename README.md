@@ -121,15 +121,24 @@ Architecture overview:
 
 
 ```
-screenshots/applicant_form.png
-screenshots/result_card1.png
-screenshots/result_card2.png
-screenshots/result_card3.png
-screenshots/result_card4.png
-screenshots/staff_dashboard.png
-screenshots/application_status_table.png
-screenshots/status_pie-chart.png
-screenshots/missing_docs_chart.png
+![Applicant Form](screenshots/applicant_form.png)
+
+![Result Card 1](screenshots/result_card1.png)
+
+![Result Card 2](screenshots/result_card2.png)
+
+![Result Card 3](screenshots/result_card3.png)
+
+![Result Card 4](screenshots/result_card4.png)
+
+![Staff Dashboard](screenshots/staff_dashboard.png)
+
+![Application Status Table](screenshots/application_status_table.png)
+
+![Status Pie Chart](screenshots/status_pie-chart.png)
+
+![Missing Documents Chart](screenshots/missing_docs_chart.png)
+
 ```
 
 ---
@@ -212,6 +221,7 @@ Backend: http://localhost:4000
 
 
 ## Thank You
+
 
 
 
