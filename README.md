@@ -122,11 +122,14 @@ Architecture overview:
 
 ```
 screenshots/applicant_form.png
-screenshots/result_card.png
-screenshots/dashboard_main.png
-screenshots/status_pie_chart.png
+screenshots/result_card1.png
+screenshots/result_card2.png
+screenshots/result_card3.png
+screenshots/result_card4.png
+screenshots/staff_dashboard.png
+screenshots/application_status_table.png
+screenshots/status_pie-chart.png
 screenshots/missing_docs_chart.png
-screenshots/applications_table.png
 ```
 
 ---
@@ -209,6 +212,7 @@ Backend: http://localhost:4000
 
 
 ## Thank You
+
 
 
 
