@@ -53,9 +53,9 @@ The dashboard provides:
 
 ## 3. Pre-Screen Decision Logic (Flowchart)
 
-```
-screenshots/flowchart.png
-```
+
+![Pre-Screen Decision Flowchart](screenshots/flowchart.png)
+
 
 Logic summary:
 
@@ -72,11 +72,7 @@ Logic summary:
 
 ## 4. System Architecture Diagram
 
-Add your architecture diagram here:
-
-```
-screenshots/architecture.png
-```
+![System Architecture](screenshots/architecture.png)
 
 Architecture overview:
 
@@ -120,27 +116,42 @@ Architecture overview:
 ## 6. Screenshots
 
 
-```
-![Applicant Form](screenshots/applicant_form.png)
 
-![Result Card 1](screenshots/result_card1.png)
+![Applicant Form](screenshots/applicant_form.png)  
+**Applicant Form**
+<br><br>
 
-![Result Card 2](screenshots/result_card2.png)
+![Result Card 1](screenshots/result_card1.png)  
+**Result Card – Rejected**
+<br><br>
 
-![Result Card 3](screenshots/result_card3.png)
+![Result Card 2](screenshots/result_card2.png)  
+**Result Card – On Hold**
+<br><br>
 
-![Result Card 4](screenshots/result_card4.png)
+![Result Card 3](screenshots/result_card3.png)  
+**Result Card – Ready for Appraisal**
+<br><br>
 
-![Staff Dashboard](screenshots/staff_dashboard.png)
+![Result Card 4](screenshots/result_card4.png)  
+**Result Card – Conditional Approval**
+<br><br>
 
-![Application Status Table](screenshots/application_status_table.png)
+![Staff Dashboard](screenshots/staff_dashboard.png)  
+**Staff Dashboard – Overview**
+<br><br>
 
-![Status Pie Chart](screenshots/status_pie-chart.png)
+![Application Status Table](screenshots/application_status_table.png)  
+**Applications Table**
+<br><br>
 
-![Missing Documents Chart](screenshots/missing_docs_chart.png)
+![Status Pie Chart](screenshots/status_pie-chart.png)  
+**Status Distribution – Pie Chart**
+<br><br>
 
-```
-
+![Missing Documents Chart](screenshots/missing_docs_chart.png)  
+**Most Common Missing Documents – Bar Chart**
+<br><br>
 ---
 
 ## 7. Test Data Used for Demonstration
@@ -221,6 +232,7 @@ Backend: http://localhost:4000
 
 
 ## Thank You
+
 
 
 
