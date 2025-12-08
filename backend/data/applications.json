@@ -25,9 +25,7 @@
     "hasBusinessProof": false,
     "status": "Rejected",
     "readinessScore": 10,
-    "missingDocuments": [
-      "KYC Documents"
-    ],
+    "missingDocuments": ["KYC Documents"],
     "recommendation": "Submit PAN, Owner PAN, Aadhaar and business address proof.",
     "createdAt": "2025-11-30T08:43:34.428Z"
   },
@@ -42,9 +40,7 @@
     "hasBusinessProof": false,
     "status": "Conditional Approval",
     "readinessScore": 80,
-    "missingDocuments": [
-      "Business Proof"
-    ],
+    "missingDocuments": ["Business Proof"],
     "recommendation": "Income eligibility looks fine. Please submit business registration / CIN / board list as applicable.",
     "createdAt": "2025-11-30T08:44:51.968Z"
   },
@@ -59,9 +55,7 @@
     "hasBusinessProof": true,
     "status": "On Hold",
     "readinessScore": 50,
-    "missingDocuments": [
-      "Income Documents"
-    ],
+    "missingDocuments": ["Income Documents"],
     "recommendation": "Upload income documents (P&L, Balance Sheet, ITR) and bank statements as applicable.",
     "createdAt": "2025-11-30T08:45:34.937Z"
   },
@@ -76,9 +70,7 @@
     "hasBusinessProof": false,
     "status": "Conditional Approval",
     "readinessScore": 80,
-    "missingDocuments": [
-      "Business Proof"
-    ],
+    "missingDocuments": ["Business Proof"],
     "recommendation": "Income eligibility looks fine. Please submit business registration / CIN / board list as applicable.",
     "createdAt": "2025-11-30T08:48:41.179Z"
   },
@@ -93,10 +85,7 @@
     "hasBusinessProof": false,
     "status": "On Hold",
     "readinessScore": 30,
-    "missingDocuments": [
-      "Income Documents",
-      "Business Proof"
-    ],
+    "missingDocuments": ["Income Documents", "Business Proof"],
     "recommendation": "Upload income documents (P&L, Balance Sheet, ITR) and bank statements as applicable.",
     "createdAt": "2025-11-30T08:51:53.104Z"
   },
@@ -126,10 +115,7 @@
     "hasBusinessProof": false,
     "status": "On Hold",
     "readinessScore": 30,
-    "missingDocuments": [
-      "Income Documents",
-      "Business Proof"
-    ],
+    "missingDocuments": ["Income Documents", "Business Proof"],
     "recommendation": "Upload income documents (P&L, Balance Sheet, ITR) and bank statements as applicable.",
     "createdAt": "2025-11-30T08:54:35.085Z"
   },
@@ -159,10 +145,7 @@
     "hasBusinessProof": false,
     "status": "On Hold",
     "readinessScore": 30,
-    "missingDocuments": [
-      "Income Documents",
-      "Business Proof"
-    ],
+    "missingDocuments": ["Income Documents", "Business Proof"],
     "recommendation": "Upload income documents (P&L, Balance Sheet, ITR) and bank statements as applicable.",
     "createdAt": "2025-11-30T09:05:18.386Z"
   },
@@ -177,9 +160,7 @@
     "hasBusinessProof": false,
     "status": "Rejected",
     "readinessScore": 10,
-    "missingDocuments": [
-      "KYC Documents"
-    ],
+    "missingDocuments": ["KYC Documents"],
     "recommendation": "Submit PAN, Owner PAN, Aadhaar and business address proof.",
     "createdAt": "2025-11-30T09:27:20.575Z"
   },
@@ -194,9 +175,7 @@
     "hasBusinessProof": false,
     "status": "Conditional Approval",
     "readinessScore": 80,
-    "missingDocuments": [
-      "Business Proof"
-    ],
+    "missingDocuments": ["Business Proof"],
     "recommendation": "Income eligibility looks fine. Please submit business registration / CIN / board list as applicable.",
     "createdAt": "2025-11-30T09:29:18.969Z"
   }

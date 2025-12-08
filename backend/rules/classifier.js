@@ -1,26 +1,3 @@
-// ======================================================================
-// SME LOAN PRE–SCREEN RULE ENGINE (FINAL BANK-GRADE VERSION)
-// ======================================================================
-//
-// Implements:
-//  ✔ Complete document validation
-//  ✔ Missing-document detection
-//  ✔ Strict status & score bands
-//  ✔ Proper "NOTHING SUBMITTED = score 0" logic
-//
-// SCORE MODEL:
-// ----------------------------------------------------------------------
-// 100 → Ready for Appraisal
-//  80 → Conditional Approval
-//  60 → On Hold   (income missing)
-//  50 → On Hold   (income + business missing)
-//  20 → Rejected  (KYC missing but some docs exist)
-//   0 → Rejected  (no documents submitted at all)
-// ======================================================================
-
-// ==============================================================
-// SME CLASSIFICATION
-// ==============================================================
 function classifySME(investment, turnover) {
   investment = Number(investment);
   turnover = Number(turnover);
@@ -31,11 +8,6 @@ function classifySME(investment, turnover) {
   return "Large";
 }
 
-// ==============================================================
-// DOCUMENT CHECKERS
-// ==============================================================
-
-// ---- KYC ----
 function checkKYC(docs) {
   const missing = [];
 
@@ -47,14 +19,12 @@ function checkKYC(docs) {
   return missing;
 }
 
-// ---- Business Proof ----
 function checkBusinessProof(docs) {
   const missing = [];
 
   if (!docs.registrationDoc)
     missing.push("Registration Document (Govt-Issued)");
 
-  // Only check CIN + Board List when business is Pvt Ltd
   if (docs.isPvt && !docs.cin)
     missing.push("Corporate Identification Number (CIN)");
 
@@ -63,7 +33,6 @@ function checkBusinessProof(docs) {
   return missing;
 }
 
-// ---- Income Proof ----
 function checkIncome(docs) {
   const missing = [];
 
@@ -84,9 +53,6 @@ function checkIncome(docs) {
   return missing;
 }
 
-// ======================================================================
-// FINAL EVALUATION ENGINE
-// ======================================================================
 function evaluateApplication(app) {
   const { investment, turnover } = app;
 
@@ -102,9 +68,6 @@ function evaluateApplication(app) {
     ...businessMissing,
   ];
 
-  // ---------------------------------------------
-  // REAL, REQUIRED DOCUMENT FIELDS (NOT isPvt)
-  // ---------------------------------------------
   const REAL_DOC_FIELDS = [
     "panBusiness",
     "panOwner",
@@ -133,10 +96,6 @@ function evaluateApplication(app) {
 
   const nothingSubmitted = realDocsMissingCount === TOTAL_REAL_DOCS;
 
-  // ===============================================================
-  // RULE 1: REJECT — KYC missing
-  // (Score = 0 if nothing submitted, else 20)
-  // ===============================================================
   if (kycMissing.length > 0) {
     const score = nothingSubmitted ? 0 : 20;
 
@@ -149,9 +108,6 @@ function evaluateApplication(app) {
     };
   }
 
-  // ===============================================================
-  // RULE 2: KYC OK but income + business both missing → ON HOLD (50)
-  // ===============================================================
   if (incomeMissing.length > 0 && businessMissing.length > 0) {
     return {
       smeCategory,
@@ -162,9 +118,6 @@ function evaluateApplication(app) {
     };
   }
 
-  // ===============================================================
-  // RULE 3: KYC OK + business proof OK + income missing → ON HOLD (60)
-  // ===============================================================
   if (incomeMissing.length > 0 && businessMissing.length === 0) {
     return {
       smeCategory,
@@ -175,9 +128,6 @@ function evaluateApplication(app) {
     };
   }
 
-  // ===============================================================
-  // RULE 4: KYC OK + income OK + business missing → CONDITIONAL (80)
-  // ===============================================================
   if (incomeMissing.length === 0 && businessMissing.length > 0) {
     return {
       smeCategory,
@@ -188,9 +138,6 @@ function evaluateApplication(app) {
     };
   }
 
-  // ===============================================================
-  // RULE 5: ALL DOCUMENTS COMPLETE → READY (100)
-  // ===============================================================
   return {
     smeCategory,
     status: "Ready for Appraisal",
