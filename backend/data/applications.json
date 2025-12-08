@@ -1,0 +1,203 @@
+[
+  {
+    "id": 1,
+    "applicantId": "1",
+    "industry": "Services",
+    "loanAmount": 3555,
+    "smeCategory": "Small",
+    "hasKyc": true,
+    "hasIncomeDocs": true,
+    "hasBusinessProof": true,
+    "status": "Ready for Appraisal",
+    "readinessScore": 100,
+    "missingDocuments": [],
+    "recommendation": "Application is complete and ready for appraisal.",
+    "createdAt": "2025-11-30T08:41:48.304Z"
+  },
+  {
+    "id": 2,
+    "applicantId": "333",
+    "industry": "Services",
+    "loanAmount": 10000,
+    "smeCategory": "Medium",
+    "hasKyc": false,
+    "hasIncomeDocs": false,
+    "hasBusinessProof": false,
+    "status": "Rejected",
+    "readinessScore": 10,
+    "missingDocuments": [
+      "KYC Documents"
+    ],
+    "recommendation": "Submit PAN, Owner PAN, Aadhaar and business address proof.",
+    "createdAt": "2025-11-30T08:43:34.428Z"
+  },
+  {
+    "id": 3,
+    "applicantId": "549",
+    "industry": "Services",
+    "loanAmount": 20000,
+    "smeCategory": "Small",
+    "hasKyc": true,
+    "hasIncomeDocs": true,
+    "hasBusinessProof": false,
+    "status": "Conditional Approval",
+    "readinessScore": 80,
+    "missingDocuments": [
+      "Business Proof"
+    ],
+    "recommendation": "Income eligibility looks fine. Please submit business registration / CIN / board list as applicable.",
+    "createdAt": "2025-11-30T08:44:51.968Z"
+  },
+  {
+    "id": 4,
+    "applicantId": "875",
+    "industry": "Manufacturing",
+    "loanAmount": 4000000,
+    "smeCategory": "Large",
+    "hasKyc": true,
+    "hasIncomeDocs": false,
+    "hasBusinessProof": true,
+    "status": "On Hold",
+    "readinessScore": 50,
+    "missingDocuments": [
+      "Income Documents"
+    ],
+    "recommendation": "Upload income documents (P&L, Balance Sheet, ITR) and bank statements as applicable.",
+    "createdAt": "2025-11-30T08:45:34.937Z"
+  },
+  {
+    "id": 5,
+    "applicantId": "508",
+    "industry": "Services",
+    "loanAmount": 45000,
+    "smeCategory": "Small",
+    "hasKyc": true,
+    "hasIncomeDocs": true,
+    "hasBusinessProof": false,
+    "status": "Conditional Approval",
+    "readinessScore": 80,
+    "missingDocuments": [
+      "Business Proof"
+    ],
+    "recommendation": "Income eligibility looks fine. Please submit business registration / CIN / board list as applicable.",
+    "createdAt": "2025-11-30T08:48:41.179Z"
+  },
+  {
+    "id": 6,
+    "applicantId": "432",
+    "industry": "Services",
+    "loanAmount": 76458,
+    "smeCategory": "Small",
+    "hasKyc": true,
+    "hasIncomeDocs": false,
+    "hasBusinessProof": false,
+    "status": "On Hold",
+    "readinessScore": 30,
+    "missingDocuments": [
+      "Income Documents",
+      "Business Proof"
+    ],
+    "recommendation": "Upload income documents (P&L, Balance Sheet, ITR) and bank statements as applicable.",
+    "createdAt": "2025-11-30T08:51:53.104Z"
+  },
+  {
+    "id": 7,
+    "applicantId": "432",
+    "industry": "Trading",
+    "loanAmount": 800000,
+    "smeCategory": "Small",
+    "hasKyc": true,
+    "hasIncomeDocs": true,
+    "hasBusinessProof": true,
+    "status": "Ready for Appraisal",
+    "readinessScore": 100,
+    "missingDocuments": [],
+    "recommendation": "Application is complete and ready for appraisal.",
+    "createdAt": "2025-11-30T08:52:18.462Z"
+  },
+  {
+    "id": 8,
+    "applicantId": "432",
+    "industry": "Services",
+    "loanAmount": 456657,
+    "smeCategory": "Small",
+    "hasKyc": true,
+    "hasIncomeDocs": false,
+    "hasBusinessProof": false,
+    "status": "On Hold",
+    "readinessScore": 30,
+    "missingDocuments": [
+      "Income Documents",
+      "Business Proof"
+    ],
+    "recommendation": "Upload income documents (P&L, Balance Sheet, ITR) and bank statements as applicable.",
+    "createdAt": "2025-11-30T08:54:35.085Z"
+  },
+  {
+    "id": 9,
+    "applicantId": "508",
+    "industry": "Services",
+    "loanAmount": 654443,
+    "smeCategory": "Micro",
+    "hasKyc": true,
+    "hasIncomeDocs": true,
+    "hasBusinessProof": true,
+    "status": "Ready for Appraisal",
+    "readinessScore": 100,
+    "missingDocuments": [],
+    "recommendation": "Application is complete and ready for appraisal.",
+    "createdAt": "2025-11-30T08:58:00.858Z"
+  },
+  {
+    "id": 10,
+    "applicantId": "435",
+    "industry": "Services",
+    "loanAmount": 910000,
+    "smeCategory": "Small",
+    "hasKyc": true,
+    "hasIncomeDocs": false,
+    "hasBusinessProof": false,
+    "status": "On Hold",
+    "readinessScore": 30,
+    "missingDocuments": [
+      "Income Documents",
+      "Business Proof"
+    ],
+    "recommendation": "Upload income documents (P&L, Balance Sheet, ITR) and bank statements as applicable.",
+    "createdAt": "2025-11-30T09:05:18.386Z"
+  },
+  {
+    "id": 11,
+    "applicantId": "967",
+    "industry": "Services",
+    "loanAmount": 500000,
+    "smeCategory": "Small",
+    "hasKyc": false,
+    "hasIncomeDocs": false,
+    "hasBusinessProof": false,
+    "status": "Rejected",
+    "readinessScore": 10,
+    "missingDocuments": [
+      "KYC Documents"
+    ],
+    "recommendation": "Submit PAN, Owner PAN, Aadhaar and business address proof.",
+    "createdAt": "2025-11-30T09:27:20.575Z"
+  },
+  {
+    "id": 12,
+    "applicantId": "453",
+    "industry": "Services",
+    "loanAmount": 700000,
+    "smeCategory": "Small",
+    "hasKyc": true,
+    "hasIncomeDocs": true,
+    "hasBusinessProof": false,
+    "status": "Conditional Approval",
+    "readinessScore": 80,
+    "missingDocuments": [
+      "Business Proof"
+    ],
+    "recommendation": "Income eligibility looks fine. Please submit business registration / CIN / board list as applicable.",
+    "createdAt": "2025-11-30T09:29:18.969Z"
+  }
+]
