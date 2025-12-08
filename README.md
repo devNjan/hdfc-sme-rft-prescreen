@@ -119,7 +119,6 @@ Architecture overview:
 
 ## 6. Screenshots
 
-Place these inside a `screenshots/` folder:
 
 ```
 screenshots/applicant_form.png
@@ -238,6 +237,7 @@ Capstone Project 2025
 This system enables **Right-First-Time SME Loan Applications**, reduces operational overhead, and improves customer experience.
 
 For additional materials such as PPT, PDF executive summary, or a system architecture redesign, feel free to request.
+
 
 
 
