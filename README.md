@@ -38,9 +38,13 @@ Missing or partial business proof
 This leads to:
 
 ❌ Higher application rejection
+
 ❌ Delays in credit appraisal
+
 ❌ Repeated follow-ups
+
 ❌ Increased branch workload
+
 ❌ Poor customer experience
 
 The bank wants a Right-First-Time system to ensure applications are correct & complete on first submission.
@@ -81,3 +85,4 @@ Conversion rates
 
 
 3. Pre-Screen Decision Logic (Flowchart)
+
