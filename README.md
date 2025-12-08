@@ -207,36 +207,9 @@ npm start
 Frontend: http://localhost:3000  
 Backend: http://localhost:4000  
 
----
-
-## 11. Why This Project Stands Out
-
-- Full end-to-end implementation  
-- Clean, modern UI  
-- Accurate rule engine aligned with the bank’s workflow  
-- Visual analytics for branch staff  
-- Readiness scoring system  
-- Clear business relevance and measurable impact  
-- Production-ready structure  
-- Highly professional README + visuals  
-
-This capstone reflects both technical skill and domain understanding.
-
----
-
-## 12. Author
-
-**Debanjan Debnath**  
-B.Tech CSE — 6th Semester  
-Capstone Project 2025  
-
----
 
 ## Thank You
 
-This system enables **Right-First-Time SME Loan Applications**, reduces operational overhead, and improves customer experience.
-
-For additional materials such as PPT, PDF executive summary, or a system architecture redesign, feel free to request.
 
 
 
