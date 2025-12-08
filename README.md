@@ -63,26 +63,37 @@ A Right-First-Time system ensures:
 
 2. Solution Overview
 
-This Pre-Screen System evaluates every application instantly and determines:
+This Pre-Screen System validates:
 
-SME Category (Micro, Small, Medium)
+Document completeness
 
-Missing documents
+SME classification
 
-Readiness Score (0–100)
+Applicant eligibility
 
-Pre-Screen Decision (Reject, On Hold, Conditional, Ready)
+Readiness score
 
-The system dramatically improves:
+Pre-screen decision
 
-Completeness of applications
+The system returns one of four outcomes:
 
-Branch processing efficiency
+Ready for Appraisal
 
-Customer clarity
+Conditional Approval
 
-Conversion rates
+On Hold
 
+Rejected
 
+The dashboard provides:
+
+Status distribution chart
+
+Missing document analysis
+
+Application list with sorting
+
+Branch-level insights
 3. Pre-Screen Decision Logic (Flowchart)
+
 
