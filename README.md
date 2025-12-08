@@ -1,9 +1,5 @@
-###SME Loan Pre-Screen System – Right-First-Time Application)
-##Capstone Project Submission
-
-Author: Debanjan Debnath
-
-# SME Loan Pre-Screen System — Right-First-Time (RFT) Engine
+# SME Loan Pre-Screen System — Right-First-Time Engine
+## Capstone Project Submission
 
 A complete end-to-end loan pre-screening solution designed to reduce document-related bounce rates, improve first-time correctness of SME loan applications, and reduce branch processing time.  
 This project implements the bank’s RFT strategy through automated checks, readiness scoring, and a staff analytics dashboard.
@@ -36,7 +32,7 @@ This Pre-Screen System validates:
 - Document completeness  
 - SME classification  
 - Applicant eligibility  
-- Readiness score  
+- Readiness score (0-100)
 - Pre-screen decision  
 
 The system returns one of four outcomes:
@@ -56,8 +52,6 @@ The dashboard provides:
 ---
 
 ## 3. Pre-Screen Decision Logic (Flowchart)
-
-Add this flowchart screenshot in your repo:
 
 ```
 screenshots/flowchart.png
@@ -244,5 +238,6 @@ Capstone Project 2025
 This system enables **Right-First-Time SME Loan Applications**, reduces operational overhead, and improves customer experience.
 
 For additional materials such as PPT, PDF executive summary, or a system architecture redesign, feel free to request.
+
 
 
